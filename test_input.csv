@@ -1,0 +1,11 @@
+name,year,km_driven,fuel,seller_type,transmission,owner,mileage,engine,max_power,torque,seats
+Maruti Swift VXI,2015,45000,Petrol,Individual,Manual,First Owner,20.4 kmpl,1197 CC,82 bhp,113Nm@ 4000rpm,5
+Hyundai i20 Sportz,2018,32000,Petrol,Dealer,Manual,First Owner,18.6 kmpl,1197 CC,83 bhp,115Nm@ 4500rpm,5
+Honda City VX,2016,60000,Petrol,Individual,Manual,Second Owner,17.4 kmpl,1497 CC,117 bhp,145Nm@ 4600rpm,5
+Toyota Innova 2.5 V,2013,90000,Diesel,Individual,Manual,First Owner,12.99 kmpl,2494 CC,100 bhp,200Nm@ 1400rpm,7
+BMW 3 Series 320d Luxury Line,2017,40000,Diesel,Dealer,Automatic,First Owner,20.0 kmpl,1995 CC,188 bhp,400Nm@ 1750rpm,5
+Audi A6 35 TFSI Matrix,2018,30000,Petrol,Dealer,Automatic,First Owner,15.2 kmpl,1984 CC,187 bhp,320Nm@ 1400rpm,5
+Land Rover Discovery Sport TD4 SE,2016,70000,Diesel,Individual,Automatic,Second Owner,12.0 kmpl,1999 CC,148 bhp,380Nm@ 1750rpm,5
+Volkswagen Polo GT TSI,2019,22000,Petrol,Dealer,Automatic,First Owner,17.2 kmpl,1197 CC,103 bhp,175Nm@ 1500rpm,5
+Tata Tiago Revotron XM,2020,15000,Petrol,Individual,Manual,First Owner,23.8 kmpl,1199 CC,84 bhp,113Nm@ 3300rpm,5
+Mahindra Scorpio S10,2015,85000,Diesel,Individual,Manual,Second Owner,15.4 kmpl,2179 CC,120 bhp,280Nm@ 1800rpm,7
